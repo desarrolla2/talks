@@ -1,69 +1,73 @@
 # Talks
 
-## ASYNC EVENT DISPATCHER ON SYMFONY
+Talks I have given at PHP and Symfony conferences and user groups since 2011, with their slides, videos and code.
+Unless noted, they are in Spanish.
 
->PHPMad 11/2017
-  
-I spoke about async events handling at [phpmad](https://www.meetup.com/es-ES/PHPMad/events/245070402/) meeting group.
+| Year | Talk | Where | Material |
+|------|------|-------|----------|
+| 2021 | [Refactoring con PHPStorm](#refactoring-con-phpstorm) | SymfonyLive Online, Spanish edition | [code][refactoring-code] · [abstract][refactoring-abstract] |
+| 2017 | [Async event dispatcher en Symfony](#async-event-dispatcher-en-symfony) | PHPMad | [slides][async-slides] · [event][async-event] |
+| 2016 | [Talking about Go](#talking-about-go) | PHPMad and Codemotion | [video][go-video] |
+| 2015 | [We.Developers 043: PHP](#wedevelopers-043-php) | We.Developers podcast | |
+| 2015 | [¿Qué le regalo a mi mujer?](#qué-le-regalo-a-mi-mujer) | PHPMad | [video][gift-video] · [code][gift-code] · [event][gift-event] |
+| 2013 | [Desarrollo de extensiones PHP en C/C++](#desarrollo-de-extensiones-php-en-cc) | PHPMad and Codemotion | [slides][ext-slides] |
+| 2013 | [Monolog](#monolog) | deSymfony, unconference | [slides][monolog-slides] |
+| 2012 | [Conquista la galaxia con Git](#conquista-la-galaxia-con-git) | Symfony Madrid | [slides][git-slides] |
+| 2012 | [HTTP caché y Varnish](#http-caché-y-varnish) | Symfony Madrid | [slides][varnish-slides] |
+| 2011 | [Introducción a PHPUnit y TDD](#introducción-a-phpunit-y-tdd) | Symfony Madrid | [slides][tdd-slides] |
 
-You can see the [slides](https://desarrolla2.github.io/talks/2017/async-event-dispatcher-en-symfony/).
+## Refactoring con PHPStorm
 
-## TALKING ABOUT GO
+How, when and why to rewrite code: an introduction to code smells and to the most useful PhpStorm shortcuts, followed
+by a live refactoring session, step by step.
 
->PHPMad and Codemotion 11/2016
-  
-I spoke about go language and their paradigms. You can see the [video](https://www.youtube.com/watch?v=bDVftei_zZ4).
+## Async event dispatcher en Symfony
 
-## We.Developers 043 – PHP
+How to handle Symfony events asynchronously.
 
->WeDevelopers 12/2015
+## Talking about Go
 
-I participated in the podcast for developers, explaining a bit the history of the php language. You can listen it 
-[here](http://wedevelopers.com/2015/12/23/we-developers-043-php)
+The Go language and its paradigms.
 
-## WHAT SHOULD I BUY FOR MY WIFE?
+## We.Developers 043: PHP
 
->PHPMad 01/2015
-  
-I spoke about recommendation systems at [phpmad](https://www.meetup.com/PHPMad/events/219383574/) user group. I spoke about 
-the main paradigms and concepts in this topic, and show some examples.
+A podcast episode on the history of PHP.
 
-You can see the [code](https://github.com/desarrolla2/talks/tree/master/2015/que-le-regalo-a-mi-mujer/src), the 
-[slides] and the [video](https://www.youtube.com/watch?v=ojsN9xG6Gyk) of talk.
+## ¿Qué le regalo a mi mujer?
 
-## DESARROLLO DE EXTENSIONES PHP EN C/C++
+Recommendation systems: the main paradigms and concepts, with working examples of collaborative and content-based
+filtering.
 
->PHPMad and Codemotion 10/2013
+## Desarrollo de extensiones PHP en C/C++
 
-I talked about how you can use the php c/c++ library for build your own custom extension. You can see the slides 
-[here](https://www.slideshare.net/desarrolla2/codemotion-madrid-2013-php-desarrollo-de-extensiones-en-c-c)
+How to build your own PHP extension with the C/C++ API.
 
-## MONOLOG
+## Monolog
 
->DeSymfony 06/2013
+A look inside Monolog.
 
-My talks was selected for DeSymfony unconference, and was my first talk out of my circle of confidence. I did a monographic
-about monolog internals. You can see the slides [here](https://www.slideshare.net/desarrolla2/de-symfony-2013-unconference-monolog-23772375) 
+## Conquista la galaxia con Git
 
+The main concepts of Git.
 
+## HTTP caché y Varnish
 
-## CONQUISTA LA GALAXIA CON GIT
+How to improve response times with HTTP caching and Varnish.
 
->Symfony Madrid 03/2012
+## Introducción a PHPUnit y TDD
 
-My last talk on Symfony Madrid user group. This talk was about the main git concepts. You can see the slides 
-[here](https://www.slideshare.net/desarrolla2/git-15675576)
+A short introduction to testing with PHPUnit and to TDD. My first talk.
 
-## HTTP CACHÉ Y VARNISH
-
->Symfony Madrid 03/2012
-
-My second talk on Symfony Madrid user group. I talked about how you can improve response times with http cache and varnish.
-You can see the slides [here](https://www.slideshare.net/desarrolla2/varnish-http-cache-12652232)
-
-## INTRODUCCIÓN A PHPUNIT / TDD
-
->Symfony Madrid 2011
-
-This was my first talks on Symfony Madrid user group. I made a little introducction about testing with phpunit and TDD. 
-You can see the slides [here](https://www.slideshare.net/desarrolla2/introduccin-a-tdd-y-phpunit)
+[refactoring-code]: https://github.com/desarrolla2/demo_symfony_live_2021
+[refactoring-abstract]: https://live.symfony.com/2021-spain/schedule
+[async-slides]: https://desarrolla2.github.io/talks/2017/async-event-dispatcher-en-symfony/
+[async-event]: https://www.meetup.com/es-ES/PHPMad/events/245070402/
+[go-video]: https://www.youtube.com/watch?v=bDVftei_zZ4
+[gift-video]: https://www.youtube.com/watch?v=ojsN9xG6Gyk
+[gift-code]: 2015/que-le-regalo-a-mi-mujer
+[gift-event]: https://www.meetup.com/PHPMad/events/219383574/
+[ext-slides]: https://www.slideshare.net/desarrolla2/codemotion-madrid-2013-php-desarrollo-de-extensiones-en-c-c
+[monolog-slides]: https://www.slideshare.net/desarrolla2/de-symfony-2013-unconference-monolog-23772375
+[git-slides]: https://www.slideshare.net/desarrolla2/git-15675576
+[varnish-slides]: https://www.slideshare.net/desarrolla2/varnish-http-cache-12652232
+[tdd-slides]: https://www.slideshare.net/desarrolla2/introduccin-a-tdd-y-phpunit
